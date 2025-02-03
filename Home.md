@@ -5,4 +5,4 @@ These mods DONT hack your computer, Overprotective users!
 Check the Virustotal test if you dont trust the .RAR file.
 If the Mods break, fix them.
 
-Contact us at username.cc@gmail.com if you have a issue.
+Contact us at usernaem.cc@gmail.com if you have a issue.
